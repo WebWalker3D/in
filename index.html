@@ -1,0 +1,130 @@
+<!doctype html>
+<!-- Copyright (c) 2026 Blaine Bouvier. Licensed under CPAL-1.0. See LICENSE. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102c2a">
+  <meta name="description" content="A little strange. A little braver. Find a believable thought, take a small step, and collect your own evidence of courage. A private inspiration generator by Blaine Bouvier.">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:title" content="in — A little strange. A little braver.">
+  <meta property="og:description" content="A surreal little space for finding your next brave step.">
+  <meta property="og:type" content="website">
+  <title>in — A little strange. A little braver.</title>
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="preload" href="./assets/portal.webp" as="image" type="image/webp">
+  <script type="module" src="./src/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#generator">Skip to your spark</a>
+  <svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2 14.5 9.5 22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5L12 2Z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4V4Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="m11 5-5 4H3v6h3l5 4V5ZM15 8c3 2 3 6 0 8M18 4c6 4 6 12 0 16"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="m11 5-5 4H3v6h3l5 4V5ZM16 9l6 6m0-6-6 6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path d="M9 8h11v13H9V8ZM15 4H4v13"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+    <symbol id="i-orbit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="11" ry="5" transform="rotate(-35 12 12)"/></symbol>
+    <symbol id="i-seed" viewBox="0 0 24 24"><path d="M12 21V10M12 16C4 16 3 8 3 8s9 0 9 8ZM12 12c0-9 9-10 9-10s0 10-9 10Z"/></symbol>
+    <symbol id="i-voice" viewBox="0 0 24 24"><path d="M5 9v6m5-10v14m5-12v10m5-6v2"/></symbol>
+    <symbol id="i-create" viewBox="0 0 24 24"><path d="m4 18 1-5L16 2l5 5L10 18l-6 1ZM13 5l5 5M3 22h18"/></symbol>
+    <symbol id="i-rise" viewBox="0 0 24 24"><path d="M3 19h18M5 15a7 7 0 0 1 14 0M12 2v3M3 6l2 2m14 0 2-2"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21S2 15 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 7-10 13-10 13Z"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 8-2 6-6 2 2-6 6-2Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  </svg>
+
+  <header class="site-header wrap">
+    <a class="wordmark" href="#" aria-label="in, home">in<span aria-hidden="true">✳</span></a>
+    <span class="brand-note">a small space for becoming</span>
+    <nav aria-label="Main navigation">
+      <a class="nav-about" href="#about">The idea</a>
+      <button class="collection-trigger" data-open-collection><svg class="icon"><use href="#i-bookmark"/></svg><span>Your collection</span><span class="count" data-saved-count>0</span></button>
+      <button id="sound-toggle" class="icon-button sound-toggle" aria-label="Turn ambient sound on" aria-pressed="false"><svg class="icon"><use href="#i-mute"/></svg></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="tiny-star" aria-hidden="true">✳</span> LET A LITTLE POSSIBILITY IN</p>
+        <h1 id="hero-title">A little strange.<br>A little <em>braver.</em></h1>
+        <p class="hero-description">Somewhere between who you are and who you’re becoming, there’s a small next step.<br> Let’s find yours.</p>
+        <a class="button button-lime hero-cta" href="#generator"><svg class="icon"><use href="#i-spark"/></svg>Find my spark</a>
+        <p class="hero-footnote">No perfect mindset required. Come as you are.</p>
+        <div class="hero-motif" aria-hidden="true"><span class="motif-orbit"></span><span class="motif-planet"></span><span class="motif-caption">you are a work<br>in possibility.</span></div>
+      </div>
+      <figure class="portal-frame" id="portal-frame">
+        <img class="portal-image" src="./assets/portal.webp" alt="A glowing doorway and a small staircase float over a still teal sea. A silver sphere hangs beside them." width="1086" height="1448" fetchpriority="high">
+        <div class="portal-vignette" aria-hidden="true"></div>
+        <div class="portal-stamp" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="stamp-circle" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0"/></defs><text><textPath href="#stamp-circle">BECOMING IS A BEAUTIFUL THING · </textPath></text></svg><span>✳</span></div>
+        <figcaption><span>A doorway, not a destination.</span><span aria-hidden="true">∞</span></figcaption>
+      </figure>
+    </section>
+
+    <div class="threshold wrap" aria-hidden="true"><span>LESS PRESSURE</span><span class="threshold-star">✳</span><span>MORE POSSIBILITY</span><span class="threshold-line"></span><span>ONE SMALL STEP AT A TIME</span></div>
+
+    <section id="generator" class="generator wrap" aria-labelledby="generator-title">
+      <div class="section-heading"><div><p class="eyebrow">A SPARK FOR WHERE YOU ARE</p><h2 id="generator-title">What could use a little courage?</h2></div><p>You set the direction.<br>We’ll open a small door.</p></div>
+      <fieldset class="path-fieldset"><legend class="sr-only">Choose what you need courage for</legend><div id="path-options" class="path-options"></div></fieldset>
+      <div class="tuning-row">
+        <fieldset class="tuning-group"><legend>How should it feel?</legend><div class="segmented" id="tone-options">
+          <label><input type="radio" name="tone" value="gentle" checked><span>Gentle</span></label>
+          <label><input type="radio" name="tone" value="grounded"><span>Grounded</span></label>
+          <label><input type="radio" name="tone" value="bold"><span>Bold</span></label>
+        </div></fieldset>
+        <fieldset class="tuning-group energy-group"><legend>Room for a step?</legend><div class="segmented" id="energy-options">
+          <label><input type="radio" name="energy" value="tiny" checked><span>A tiny one</span></label>
+          <label><input type="radio" name="energy" value="small"><span>A little stretch</span></label>
+          <label><input type="radio" name="energy" value="brave"><span>Feeling brave</span></label>
+        </div></fieldset>
+      </div>
+
+      <article class="spark-card" id="spark-card" data-world="bloom" aria-labelledby="spark-line">
+        <div class="spark-main">
+          <div class="spark-topline"><span class="eyebrow" id="spark-title">A SMALL DOOR OPENS</span><span class="spark-symbol" aria-hidden="true">✳</span></div>
+          <blockquote><p id="spark-line">You don’t have to feel ready to make a small beginning.</p></blockquote>
+          <p class="spark-perspective" id="spark-perspective">The first step can be small enough to take exactly as you are.</p>
+          <div class="spark-actions"><button id="save-spark" class="text-button" aria-pressed="false"><svg class="icon"><use href="#i-bookmark"/></svg><span>Keep this spark</span></button><div class="spark-share"><button id="copy-spark" class="icon-button" aria-label="Copy this spark"><svg class="icon"><use href="#i-copy"/></svg></button><button id="download-spark" class="icon-button" aria-label="Download this spark as an image"><svg class="icon"><use href="#i-download"/></svg></button></div></div>
+        </div>
+        <div class="spark-step">
+          <span class="eyebrow">MAKE IT REAL</span>
+          <div class="mini-portal" aria-hidden="true"><span></span><i></i></div>
+          <h3 id="action-title">Open the smallest door</h3>
+          <p id="action-detail">Choose one thing you can begin in the next minute.</p>
+          <span class="time-label"><svg class="icon"><use href="#i-clock"/></svg><span id="action-minutes">About 1 minute</span></span>
+          <button class="button button-dark" id="begin-step">I’ll try this</button>
+        </div>
+      </article>
+      <div class="generate-row"><p>Take what helps. Leave what doesn’t.</p><button id="generate" class="button button-lime"><svg class="icon"><use href="#i-spark"/></svg>Another spark</button></div>
+      <p id="spark-announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+    </section>
+
+    <section id="constellation" class="universe-section wrap" aria-labelledby="universe-title">
+      <div class="universe-copy"><p class="eyebrow">YOUR POCKET UNIVERSE</p><h2 id="universe-title">Small steps.<br> <em>Real proof.</em></h2><p>Confidence can begin with something you’ve actually done. Keep your attempts here. Let them remind you.</p><button class="text-button light" data-open-evidence>See your moments <span class="count" data-evidence-count>0</span></button><span class="local-note"><svg class="icon"><use href="#i-orbit"/></svg>Kept in this browser. Yours to export.</span></div>
+      <div class="universe-map"><svg id="constellation-svg" viewBox="0 0 600 310" role="img" aria-label="Your constellation is waiting for its first moment"><defs><radialGradient id="planet-gradient"><stop offset="0" stop-color="#edffc5"/><stop offset="1" stop-color="#96b878"/></radialGradient></defs><g id="constellation-stars"></g></svg><div id="universe-caption" class="universe-caption"><span class="empty-orbit" aria-hidden="true">✧</span><p>A whole universe starts<br>with one small thing.</p></div><p id="latest-moment" class="latest-moment" hidden></p></div>
+    </section>
+
+    <section id="about" class="about-section wrap" aria-labelledby="about-title"><div class="about-mark" aria-hidden="true">in<span>✳</span></div><div><p class="eyebrow">WONDER, WITH SOMEWHERE TO GO</p><h2 id="about-title">An encouraging thought is a start.<br> A small action makes it yours.</h2><p>in is a little room for possibility. Choose what you’re facing, find words that feel believable, and try a step that fits today. When you return, you can keep a note of the attempt. Even if it was messy. Especially if it was messy.</p><p class="about-small">Original, thoughtfully written prompts. No account. No tracking. No pressure to keep a streak.</p></div></section>
+  </main>
+
+  <footer class="site-footer wrap"><p><a href="https://github.com/WebWalker3D/in" target="_blank" rel="noopener noreferrer">in by Blaine Bouvier</a><span>© 2026 Blaine Bouvier</span></p><div><button id="motion-toggle" class="footer-button" aria-pressed="false">Pause motion</button><button id="privacy-open" class="footer-button">Your privacy</button><a href="./LICENSE" class="footer-button">CPAL-1.0</a><a href="https://github.com/WebWalker3D/in" target="_blank" rel="noopener noreferrer" class="footer-button">Source</a></div><span class="footer-tagline">There is more in you.</span></footer>
+
+  <dialog id="ritual-dialog" class="dialog ritual-dialog" aria-labelledby="ritual-title"><div class="dialog-inner"><button class="icon-button dialog-close" data-close-dialog aria-label="Close your next step"><svg class="icon"><use href="#i-close"/></svg></button><p class="eyebrow">ONE SMALL ACT OF COURAGE</p><div class="ritual-symbol" aria-hidden="true">✳</div><h2 id="ritual-title">A small step is still a step.</h2><p id="ritual-detail"></p><div class="timer-area"><button id="timer-toggle" class="timer-button"><svg class="icon"><use href="#i-clock"/></svg><span>Start a one-minute space</span></button><span id="timer-display" class="timer-display" role="timer" aria-label="One minute remaining">1:00</span></div><p class="ritual-permission">You can leave this open while you try. The timer is optional.</p><button id="finish-step" class="button button-lime">I gave it a go</button><button class="text-button ritual-later" data-close-dialog>Another time is okay, too</button></div></dialog>
+
+  <dialog id="reflection-dialog" class="dialog reflection-dialog" aria-labelledby="reflection-title"><div class="dialog-inner"><button class="icon-button dialog-close" data-close-dialog aria-label="Close reflection"><svg class="icon"><use href="#i-close"/></svg></button><p class="eyebrow">THAT ATTEMPT COUNTS</p><h2 id="reflection-title">A new point of light.</h2><p id="reflection-question">What did you notice when you tried?</p><form id="reflection-form"><label for="reflection-note">A note to your future self <span>(optional)</span></label><textarea id="reflection-note" maxlength="1200" rows="4" placeholder="I tried. Here’s what happened…"></textarea><p class="input-hint">Just for you. Saved in this browser when you keep this moment.</p><button class="button button-lime" type="submit"><svg class="icon"><use href="#i-spark"/></svg>Keep this moment</button></form></div></dialog>
+
+  <dialog id="collection-dialog" class="dialog collection-dialog" aria-labelledby="collection-title"><div class="dialog-inner"><button class="icon-button dialog-close" data-close-dialog aria-label="Close your collection"><svg class="icon"><use href="#i-close"/></svg></button><p class="eyebrow">THINGS WORTH KEEPING</p><h2 id="collection-title">Your collection.</h2><p class="collection-intro">A few words to return to. A few reasons to trust yourself.</p><div class="collection-tabs" role="tablist" aria-label="Your collection"><button id="tab-saved" role="tab" aria-selected="true" aria-controls="panel-saved" data-tab="saved">Saved sparks <span data-saved-count>0</span></button><button id="tab-evidence" role="tab" aria-selected="false" aria-controls="panel-evidence" tabindex="-1" data-tab="evidence">Your moments <span data-evidence-count>0</span></button></div><section id="panel-saved" role="tabpanel" aria-labelledby="tab-saved" tabindex="0"><div id="saved-list" class="collection-list"></div></section><section id="panel-evidence" role="tabpanel" aria-labelledby="tab-evidence" tabindex="0" hidden><div id="evidence-list" class="collection-list"></div></section><div class="collection-data"><p id="storage-status">Stored on this device, in this browser. Export a backup to keep it safe.</p><div><button id="export-data" class="text-button">Export collection</button><label class="text-button import-label" for="import-data">Import backup<input id="import-data" type="file" accept="application/json,.json" class="sr-only"></label><button id="clear-data" class="text-button danger">Clear my data</button></div></div></div></dialog>
+
+  <dialog id="privacy-dialog" class="dialog privacy-dialog" aria-labelledby="privacy-title"><div class="dialog-inner"><button class="icon-button dialog-close" data-close-dialog aria-label="Close privacy information"><svg class="icon"><use href="#i-close"/></svg></button><p class="eyebrow">A LITTLE SPACE OF YOUR OWN</p><h2 id="privacy-title">Your words stay with you.</h2><p>in generates sparks from an original collection stored with the app. Your choices, saved sparks, and reflections stay in this browser’s local storage. The app sends none of them to a server.</p><p>There are no analytics, advertising scripts, accounts, or external AI requests in the app. Your hosting provider may keep ordinary access logs. A private hosted preview can also require a host sign-in.</p><p>Local storage is not encrypted. Anyone with access to this browser profile could read it. Clearing browser data removes your collection; exporting creates a readable JSON backup you control.</p><p>You can export, import, or clear everything in Your collection. Ambient sound starts only when you turn it on. Motion follows your device preference, and you can pause it below.</p><p class="privacy-footnote">in is an inspiration and reflection tool. Its effect on confidence has not been clinically evaluated.</p><button class="button button-lime" data-close-dialog>Back to possibility</button></div></dialog>
+
+  <dialog id="confirm-dialog" class="dialog confirm-dialog" aria-labelledby="confirm-title"><div class="dialog-inner"><h2 id="confirm-title">Clear your collection?</h2><p id="confirm-description">This removes saved sparks, moments, and preferences from this browser. You can export a backup first.</p><div class="confirm-actions"><button class="button button-outline" data-close-dialog>Keep everything</button><button id="confirm-clear" class="button button-dark">Clear my data</button></div></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <noscript><div class="noscript">in needs JavaScript to generate sparks and keep your collection. Enable it to open a little possibility.</div></noscript>
+</body>
+</html>

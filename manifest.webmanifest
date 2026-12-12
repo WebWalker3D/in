@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "in — A little strange. A little braver.",
+  "short_name": "in",
+  "description": "A private, surreal space for your next brave step.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#102c2a",
+  "theme_color": "#102c2a",
+  "icons": [{"src":"./assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
